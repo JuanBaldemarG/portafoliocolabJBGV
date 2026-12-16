@@ -96,6 +96,8 @@ Google Colab, Jupyter, Databricks, Orange, Minitab, Gradio, Streamlit, Scikit-Le
 
 ### Anomalías y SPC
 
+- [Confiabilidad con enfoque de negocio](notebooks/anomalias-spc/Confiabilidad_Enfoque_Negocio.ipynb)
+
 - [Gráfica tipo C](notebooks/anomalias-spc/GRAFICA_TIPO_C.ipynb)
 - [Control estadístico de procesos con cartas Shewhart](notebooks/anomalias-spc/control_estadistico_shewhart_colab.ipynb)
 - [Monitoreo de deriva en sensores con EWMA y Gradio](notebooks/anomalias-spc/ewma_sensor_gradio_colab.ipynb)
