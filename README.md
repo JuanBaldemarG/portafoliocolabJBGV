@@ -1,6 +1,6 @@
 # Portafolios de Analítica, Ciencia y Minería de Datos
 
-Repositorio académico del Dr. Juan Baldemar Garza Villegas para alumnos de posgrado y educación continua. Reúne 111 notebooks de Jupyter, datasets, materiales de apoyo y herramientas aplicadas a la analítica, la ciencia de datos, la inteligencia artificial y la minería de datos.
+Repositorio académico del Dr. Juan Baldemar Garza Villegas para alumnos de posgrado y educación continua. Reúne 112 notebooks de Jupyter, datasets, materiales de apoyo y herramientas aplicadas a la analítica, la ciencia de datos, la inteligencia artificial y la minería de datos.
 
 Los notebooks están preparados principalmente para Google Colab e incluyen ejercicios guiados, soluciones, casos industriales, ejemplos reproducibles y prácticas con datos reales o de uso educativo.
 
@@ -97,6 +97,7 @@ Google Colab, Jupyter, Databricks, Orange, Minitab, Gradio, Streamlit, Scikit-Le
 ### Anomalías y SPC
 
 - [Confiabilidad con enfoque de negocio](notebooks/anomalias-spc/Confiabilidad_Enfoque_Negocio.ipynb)
+- [MTBF, MTTR y disponibilidad de máquinas](notebooks/anomalias-spc/Ejercicio_MTBF_MTTR_Disponibilidad.ipynb)
 
 - [Gráfica tipo C](notebooks/anomalias-spc/GRAFICA_TIPO_C.ipynb)
 - [Control estadístico de procesos con cartas Shewhart](notebooks/anomalias-spc/control_estadistico_shewhart_colab.ipynb)
