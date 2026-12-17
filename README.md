@@ -204,6 +204,7 @@ Google Colab, Jupyter, Databricks, Orange, Minitab, Gradio, Streamlit, Scikit-Le
 - [Módulo 5 — Resumen extractivo con TextRank](notebooks/mineria-texto/mineria_texto_textrank_colab.ipynb)
 - [Módulo 6 — Análisis de sentimiento tradicional](notebooks/mineria-texto/analisis_sentimiento_tradicional_colab.ipynb)
 - [Módulo 7 — Clasificación de intención](notebooks/mineria-texto/clasificacion_intencion_colab.ipynb)
+- [Módulo 8 — Social listening y alertas de reputación](notebooks/mineria-texto/social_listening_brisalia.ipynb)
 
 ### Anomaly Detection en Minería de Datos
 
