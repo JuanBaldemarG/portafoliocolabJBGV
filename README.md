@@ -150,6 +150,10 @@ Google Colab, Jupyter, Databricks, Orange, Minitab, Gradio, Streamlit, Scikit-Le
 - [Predicción de costos médicos con Machine Learning](notebooks/insurance/ML_Prediccion_Costos_Medicos.ipynb)
 - [Regresión comparativa para predecir el desempeño escolar en matemáticas](notebooks/regresion/desempeno_escolar.ipynb)
 
+### Riesgo crediticio
+
+- [Clasificación del riesgo crediticio con costos de error](notebooks/riesgo-credito/riesgo_credito_aleman.ipynb)
+
 ### Iris y despliegue de modelos
 
 - [Flujo end-to-end con Iris](notebooks/iris/End_to_end_iris.ipynb)
