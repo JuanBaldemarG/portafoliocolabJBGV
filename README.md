@@ -148,6 +148,7 @@ Google Colab, Jupyter, Databricks, Orange, Minitab, Gradio, Streamlit, Scikit-Le
 ### Costos médicos
 
 - [Predicción de costos médicos con Machine Learning](notebooks/insurance/ML_Prediccion_Costos_Medicos.ipynb)
+- [Regresión comparativa para predecir el desempeño escolar en matemáticas](notebooks/regresion/desempeno_escolar.ipynb)
 
 ### Iris y despliegue de modelos
 
