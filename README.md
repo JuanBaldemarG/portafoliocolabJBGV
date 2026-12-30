@@ -221,6 +221,7 @@ Google Colab, Jupyter, Databricks, Orange, Minitab, Gradio, Streamlit, Scikit-Le
 ### Aprendizaje no supervisado
 
 - [Clustering K-Means con osos](notebooks/no-supervisado/osos_kmeans.ipynb)
+- [Cluster Jerárquico — Segmentación de clientes](notebooks/no-supervisado/segmentacion_clientes_mall.ipynb)
 
 ### Pruebas de hipótesis
 
